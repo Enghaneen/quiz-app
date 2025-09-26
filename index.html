@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="quiz-header">
+      <h1>📝 Quiz App</h1>
+      <p>Answer all questions and click submit to see your results!</p>
+    </header>
+
+    <main class="quiz-content">
+      <div id="questions-container" class="questions-container"></div>
+
+      <div class="quiz-controls">
+        <button id="reset-btn" class="btn btn-secondary">
+          🔄 Reset Answers
+        </button>
+        <button id="submit-btn" class="btn btn-primary">
+          ✅ Submit Quiz
+        </button>
+      </div>
+    </main>
+
+    <div id="results-container" class="results-container hidden">
+      <div class="results-content">
+        <h2>📊 Quiz Results</h2>
+        <div class="score-display">
+          <span id="score-text" class="score-text"></span>
+          <span id="pass-fail-text" class="pass-fail-text"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
